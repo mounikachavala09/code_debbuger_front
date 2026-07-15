@@ -1,7 +1,7 @@
 import gradio as gr
 import requests
 
-BACKEND_URL = "https://code-debbuger-backend.onrender.com"
+BACKEND_URL = "https://code-debbuger-backend.onrender.com/debug"
 
 
 def debug_code(language, code):
